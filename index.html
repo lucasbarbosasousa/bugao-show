@@ -3,66 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Passeios de buggy e 4×4 com Roberto Tiba em João Pessoa, pelo litoral da Paraíba e em roteiros personalizados.">
+  <meta name="description" content="Reserve seu passeio de buggy ou 4×4 em João Pessoa com Roberto Tiba. Conheça os litorais Norte e Sul da Paraíba ou combine um roteiro personalizado.">
   <meta name="page-type" content="service">
   <meta name="site-kind" content="other">
-  <title>Bugão Show | Passeios de buggy em João Pessoa</title>
+  <title>Passeios de buggy em João Pessoa | Bugão Show</title>
+  <link rel="canonical" href="https://lucasbarbosasousa.github.io/bugao-show/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Bugão Show">
+  <meta property="og:title" content="Passeios de buggy em João Pessoa | Bugão Show">
+  <meta property="og:description" content="Reserve seu passeio de buggy ou 4×4 em João Pessoa com Roberto Tiba. Conheça os litorais Norte e Sul da Paraíba ou combine um roteiro personalizado.">
+  <meta property="og:url" content="https://lucasbarbosasousa.github.io/bugao-show/">
+  <meta property="og:image" content="https://lucasbarbosasousa.github.io/bugao-show/assets/bugao-show-compartilhamento.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Buggy amarelo do Bugão Show em um mirante com a orla ao fundo">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://lucasbarbosasousa.github.io/bugao-show/#bugao-show",
+    "name": "Bugão Show",
+    "url": "https://lucasbarbosasousa.github.io/bugao-show/",
+    "description": "Reserve seu passeio de buggy ou 4×4 em João Pessoa com Roberto Tiba. Conheça os litorais Norte e Sul da Paraíba ou combine um roteiro personalizado.",
+    "image": "https://lucasbarbosasousa.github.io/bugao-show/assets/bugao-show-compartilhamento.webp",
+    "telephone": "+5583999441272",
+    "email": "bugaoshow@gmail.com",
+    "areaServed": {
+      "@type": "City",
+      "name": "João Pessoa",
+      "containedInPlace": { "@type": "State", "name": "Paraíba" }
+    }
+  }
+  </script>
+  <link rel="icon" type="image/webp" sizes="64x64" href="assets/favicon.webp">
   <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
 </head>
 <body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-whatsapp" viewBox="0 0 16 16">
+      <path fill="currentColor" d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.065 7.926c0 1.399.366 2.76 1.058 3.965L0 16l4.204-1.102A7.928 7.928 0 0 0 7.994 16h.003c4.368 0 7.927-3.558 7.93-7.926a7.9 7.9 0 0 0-2.326-5.748ZM7.994 14.66h-.003a6.585 6.585 0 0 1-3.35-.917l-.24-.143-2.494.654.666-2.432-.157-.25A6.57 6.57 0 0 1 1.4 7.926 6.594 6.594 0 0 1 7.997 1.34c1.76 0 3.413.687 4.656 1.933a6.56 6.56 0 0 1 1.93 4.66c-.003 3.707-2.961 6.727-6.589 6.727Zm3.615-4.932c-.198-.1-1.172-.578-1.354-.645-.182-.066-.314-.1-.446.1-.131.198-.512.645-.627.777-.116.132-.231.149-.43.05-.198-.1-.836-.309-1.591-.983-.589-.525-.987-1.175-1.102-1.373-.116-.198-.012-.305.087-.404.09-.089.198-.231.298-.347.099-.115.132-.198.198-.33.066-.132.033-.247-.017-.347-.049-.099-.446-1.074-.611-1.471-.161-.387-.325-.334-.446-.34a7.71 7.71 0 0 0-.38-.007.729.729 0 0 0-.529.248c-.182.198-.694.678-.694 1.653s.711 1.917.81 2.049c.099.132 1.397 2.132 3.385 2.989.473.204.842.326 1.13.417.475.151.908.13 1.25.079.381-.057 1.172-.48 1.337-.943.166-.463.166-.86.116-.943-.049-.082-.181-.132-.38-.231Z"/>
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"/>
+    </symbol>
+  </svg>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="header" id="inicio">
     <div class="wrap navigation">
       <a href="#inicio" aria-label="Bugão Show, início"><img class="logo" src="assets/logo.webp" alt="Bugão Show" width="150" height="60"></a>
-      <nav aria-label="Menu principal">
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="menu-gaveta" aria-expanded="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="primary-nav" aria-label="Menu principal">
         <a href="#sobre">Sobre</a>
         <a href="#passeios">Passeios</a>
         <a href="#galeria">Galeria</a>
         <a href="#videos">Vídeos</a>
-        <a href="#contato">Contato</a>
+        <a class="button button-outline" href="#contato" target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Contato</a>
       </nav>
+      <dialog class="menu-drawer" id="menu-gaveta" aria-labelledby="menu-titulo">
+        <div class="drawer-header">
+          <h2 id="menu-titulo">Menu</h2>
+          <form method="dialog">
+            <button class="menu-close" type="submit" aria-label="Fechar menu" autofocus>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+            </button>
+          </form>
+        </div>
+      </dialog>
     </div>
   </header>
   <main id="conteudo">
     <section class="hero" aria-labelledby="titulo">
-      <div class="hero-copy" data-enter>
+      <picture class="hero-media">
+        <source media="(max-width: 900px)" srcset="assets/sul/buggy-praia-ensolarada-480.webp 480w, assets/sul/buggy-praia-ensolarada-800.webp 800w, assets/sul/buggy-praia-ensolarada.webp 1086w" sizes="100vw" width="1086" height="1448">
+        <img class="hero-photo" fetchpriority="high" srcset="assets/sul/buggy-estrada-costeira-960.webp 960w, assets/sul/buggy-estrada-costeira.webp 1448w" sizes="100vw" src="assets/sul/buggy-estrada-costeira.webp" alt="Buggy amarelo com vista para o litoral da Paraíba" width="1448" height="1086">
+      </picture>
+      <div class="hero-copy wrap" data-enter>
         <div>
           <p class="location">João Pessoa · Paraíba</p>
           <h1 id="titulo">Passeios de buggy em João Pessoa</h1>
           <p>Explore praias, falésias e mirantes com Roberto Tiba a bordo do Bugão Show ou da Vitara 4×4.</p>
-          <a class="button" href="https://wa.me/5583999441272?text=Ol%C3%A1%2C%20gostaria%20de%20reservar%20um%20passeio%20com%20o%20Bug%C3%A3o%20Show.">Reservar pelo WhatsApp</a>
+          <a class="button" href="https://wa.me/5583999441272?text=Ol%C3%A1%2C%20gostaria%20de%20reservar%20um%20passeio%20com%20o%20Bug%C3%A3o%20Show." target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Reservar pelo WhatsApp</a>
         </div>
       </div>
-      <img class="hero-photo" fetchpriority="high" src="assets/sul/foto-11.webp" alt="Buggy amarelo em um mirante com vista para o mar e as falésias" width="1200" height="1600">
     </section>
     <section class="wrap about section" id="sobre">
-      <img loading="lazy" src="assets/norte/foto-06.webp" alt="Buggy amarelo entre coqueiros" width="1200" height="1600">
+      <img loading="lazy" decoding="async" src="assets/sul/foto-02.webp" alt="Buggy amarelo à beira-mar, com falésias ao fundo" width="1200" height="1600">
       <div>
         <h2>Sobre o Bugão Show</h2>
         <p>Roberto Tiba conduz passeios de buggy e 4×4 pelo litoral norte e sul da Paraíba, com roteiros também no Rio Grande do Norte e em Pernambuco.</p>
         <p>O ponto de partida é João Pessoa. Escolha um roteiro pelo litoral ou combine seu próprio passeio com Tiba.</p>
-        <a class="text-link" href="#passeios">Conhecer os roteiros</a>
+        <a class="button" href="#passeios" target="_blank" rel="noopener noreferrer">Conhecer os roteiros</a>
       </div>
     </section>
     <section class="tours section" id="passeios">
       <div class="wrap">
         <h2>Nossos passeios</h2>
         <article class="tour" id="litoral-norte">
-          <img loading="lazy" src="assets/norte/foto-01.webp" alt="Buggy amarelo na balsa" width="1600" height="1200">
+          <img loading="lazy" decoding="async" src="assets/norte/foto-05.webp" alt="Buggy amarelo na areia com falésias ao fundo" width="1200" height="1600">
           <div>
             <h3>Litoral Norte</h3>
             <p>De João Pessoa a Lucena, passando pelas praias de Manaíra, Bessa e Intermares.</p>
             <details><summary>Ver itinerário</summary><p>O roteiro segue pela BR-230 até Cabedelo. De lá, a balsa cruza o Rio Paraíba até Lucena, com um trecho de cerca de 15 km pelas praias do litoral norte.</p></details>
-            <a class="text-link" href="https://wa.me/5583999441272?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20passeio%20do%20Litoral%20Norte.">Consultar disponibilidade</a>
+            <a class="button" href="https://wa.me/5583999441272?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20passeio%20do%20Litoral%20Norte." target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Consultar disponibilidade</a>
           </div>
         </article>
         <article class="tour" id="litoral-sul">
-          <img loading="lazy" src="assets/sul/foto-11.webp" alt="Buggy amarelo em um mirante com vista para o mar e as falésias" width="1200" height="1600">
+          <img loading="lazy" decoding="async" src="assets/sul/foto-09.webp" alt="Buggy amarelo de frente, entre falésias avermelhadas" width="1200" height="1600">
           <div>
             <h3>Litoral Sul</h3>
             <p>Um dia entre as falésias e praias de Conde, com paradas em Coqueirinho e Tambaba.</p>
             <details><summary>Ver itinerário</summary><p>O roteiro inclui Barra de Gramame, Praia do Amor, os mirantes Dedo de Deus, das Tartarugas e Castelo da Princesinha, além de Coqueirinho e Tambaba. Duração média de oito horas.</p></details>
-            <a class="text-link" href="https://wa.me/5583999441272?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20passeio%20do%20Litoral%20Sul.">Consultar disponibilidade</a>
+            <a class="button" href="https://wa.me/5583999441272?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20passeio%20do%20Litoral%20Sul." target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Consultar disponibilidade</a>
           </div>
         </article>
         <article class="tour" id="roteiro-personalizado">
@@ -71,52 +131,75 @@
             <h3>Roteiro personalizado</h3>
             <p>Combine com Tiba um passeio de buggy ou 4×4 pela Paraíba, Rio Grande do Norte ou Pernambuco.</p>
             <details><summary>Ver opções</summary><p>Entre as opções estão o tour pela cidade, caminhadas ecológicas e visitas a praias como Pipa, Barra do Cunhaú e Porto de Galinhas.</p></details>
-            <a class="text-link" href="https://wa.me/5583999441272?text=Ol%C3%A1%2C%20gostaria%20de%20combinar%20um%20roteiro%20personalizado.">Combinar um roteiro</a>
+            <a class="button" href="https://wa.me/5583999441272?text=Ol%C3%A1%2C%20gostaria%20de%20combinar%20um%20roteiro%20personalizado." target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Combinar um roteiro</a>
           </div>
         </article>
       </div>
+      <svg class="section-wave" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 40C190 0 324 0 510 41S790 91 971 60s299-63 469-40v76H0Z"/>
+      </svg>
     </section>
     <section class="section" id="galeria">
       <div class="wrap">
-        <h2>Galeria</h2>
-        <h3>Litoral Norte</h3>
+        <h2>Galeria dos passeios</h2>
         <div class="gallery">
-            <a href="assets/norte/foto-01.webp"><img loading="lazy" src="assets/norte/foto-01.webp" alt="Buggy amarelo na balsa" width="1600" height="1200"></a>
-            <a href="assets/norte/foto-02.webp"><img loading="lazy" src="assets/norte/foto-02.webp" alt="Buggy amarelo em frente a uma falésia" width="1200" height="1600"></a>
-            <a href="assets/norte/foto-04.webp"><img loading="lazy" src="assets/norte/foto-04.webp" alt="Buggy amarelo ao pôr do sol" width="1200" height="1600"></a>
-            <a href="assets/norte/foto-05.webp"><img loading="lazy" src="assets/norte/foto-05.webp" alt="Buggy amarelo na areia com falésias ao fundo" width="1200" height="1600"></a>
-            <a href="assets/norte/foto-06.webp"><img loading="lazy" src="assets/norte/foto-06.webp" alt="Buggy amarelo entre coqueiros" width="1200" height="1600"></a>
-            <a href="assets/norte/foto-07.webp"><img loading="lazy" src="assets/norte/foto-07.webp" alt="Buggy amarelo em frente a uma igreja histórica" width="1600" height="719"></a>
+          <a href="assets/sul/foto-03.webp"><img loading="lazy" decoding="async" src="assets/sul/foto-03.webp" alt="Buggy amarelo em um mirante com a orla ao fundo" width="1600" height="1200"></a>
+          <a href="assets/norte/foto-05.webp"><img loading="lazy" decoding="async" src="assets/norte/foto-05.webp" alt="Buggy amarelo na areia com falésias ao fundo" width="1200" height="1600"></a>
+          <a href="assets/sul/foto-09.webp"><img loading="lazy" decoding="async" src="assets/sul/foto-09.webp" alt="Buggy amarelo de frente, entre falésias avermelhadas" width="1200" height="1600"></a>
+          <a href="assets/sul/foto-02.webp"><img loading="lazy" decoding="async" src="assets/sul/foto-02.webp" alt="Buggy amarelo à beira-mar, com falésias ao fundo" width="1200" height="1600"></a>
+          <a href="assets/sul/foto-01.webp"><img loading="lazy" decoding="async" src="assets/sul/foto-01.webp" alt="Buggy amarelo acompanhado de outros buggies junto às falésias" width="1200" height="1600"></a>
+          <a href="assets/norte/buggy-na-praia.webp"><img loading="lazy" decoding="async" src="assets/norte/buggy-na-praia.webp" alt="Buggy amarelo percorrendo a faixa de areia do Litoral Norte" width="478" height="850"></a>
+          <a href="assets/sul/foto-11.webp"><img loading="lazy" decoding="async" src="assets/sul/foto-11.webp" alt="Buggy amarelo em um mirante com vista para o mar e as falésias" width="1200" height="1600"></a>
         </div>
-        <h3>Litoral Sul</h3>
-        <div class="gallery">
-            <a href="assets/sul/foto-01.webp"><img loading="lazy" src="assets/sul/foto-01.webp" alt="Buggy amarelo e outros buggies junto às falésias" width="1200" height="1600"></a>
-            <a href="assets/sul/foto-02.webp"><img loading="lazy" src="assets/sul/foto-02.webp" alt="Buggy amarelo à beira-mar, com falésias ao fundo" width="1200" height="1600"></a>
-            <a href="assets/sul/foto-03.webp"><img loading="lazy" src="assets/sul/foto-03.webp" alt="Buggy amarelo em um mirante com a orla ao fundo" width="1600" height="1200"></a>
-            <a href="assets/sul/foto-04.webp"><img loading="lazy" src="assets/sul/foto-04.webp" alt="Buggy amarelo entre coqueiros à beira-mar" width="1200" height="1600"></a>
-            <a href="assets/sul/foto-08.webp"><img loading="lazy" src="assets/sul/foto-08.webp" alt="Buggy amarelo no alto de um mirante litorâneo" width="1200" height="1600"></a>
-            <a href="assets/sul/foto-09.webp"><img loading="lazy" src="assets/sul/foto-09.webp" alt="Buggy amarelo de frente, entre falésias avermelhadas" width="1200" height="1600"></a>
-            <a href="assets/sul/foto-11.webp"><img loading="lazy" src="assets/sul/foto-11.webp" alt="Buggy amarelo em um mirante com vista para o mar e as falésias" width="1200" height="1600"></a>
+        <div class="gallery-actions">
+          <a class="button button-outline" href="https://www.instagram.com/bugaoshow.turismo/" target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-instagram"></use></svg>Ver no Instagram</a>
+          <a class="button" href="https://wa.me/5583999441272" target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Falar pelo WhatsApp</a>
         </div>
       </div>
     </section>
     <section class="videos section" id="videos">
       <div class="wrap">
         <h2>Vídeos dos passeios</h2>
-        <h3>Litoral Norte</h3>
-        <div class="video-grid">
-            <video controls playsinline preload="none" poster="assets/norte/video-01.webp" aria-label="Vídeo 1 — Litoral Norte"><source src="assets/norte/video-01.mp4" type="video/mp4"></video>
-            <video controls playsinline preload="none" poster="assets/norte/video-02.webp" aria-label="Vídeo 2 — Litoral Norte"><source src="assets/norte/video-02.mp4" type="video/mp4"></video>
+        <div class="video-groups">
+        <div class="video-group" aria-labelledby="videos-norte">
+          <h3 id="videos-norte">Litoral Norte</h3>
+          <div class="video-pair">
+            <video controls playsinline preload="none" poster="assets/norte/video-01.webp" aria-label="Litoral Norte, vídeo 1">
+              <source src="assets/norte/video-01.mp4" type="video/mp4">
+              <a href="assets/norte/video-01.mp4">Abrir vídeo 1</a>
+            </video>
+            <video controls playsinline preload="none" poster="assets/norte/video-02.webp" aria-label="Litoral Norte, vídeo 2">
+              <source src="assets/norte/video-02.mp4" type="video/mp4">
+              <a href="assets/norte/video-02.mp4">Abrir vídeo 2</a>
+            </video>
+          </div>
         </div>
-        <h3>Litoral Sul</h3>
-        <div class="video-grid">
-            <video controls playsinline preload="none" poster="assets/sul/video-01.webp" aria-label="Vídeo 1 — Litoral Sul"><source src="assets/sul/video-01.mp4" type="video/mp4"></video>
-            <video controls playsinline preload="none" poster="assets/sul/video-02.webp" aria-label="Vídeo 2 — Litoral Sul"><source src="assets/sul/video-02.mp4" type="video/mp4"></video>
+        <div class="video-group" aria-labelledby="videos-sul">
+          <h3 id="videos-sul">Litoral Sul</h3>
+          <div class="video-pair">
+            <video controls playsinline preload="none" poster="assets/sul/video-01.webp" aria-label="Litoral Sul, vídeo 1">
+              <source src="assets/sul/video-01.mp4" type="video/mp4">
+              <a href="assets/sul/video-01.mp4">Abrir vídeo 1</a>
+            </video>
+            <video controls playsinline preload="none" poster="assets/sul/video-02.webp" aria-label="Litoral Sul, vídeo 2">
+              <source src="assets/sul/video-02.mp4" type="video/mp4">
+              <a href="assets/sul/video-02.mp4">Abrir vídeo 2</a>
+            </video>
+          </div>
         </div>
-        <h3>Outros passeios</h3>
-        <div class="video-grid">
-            <video controls playsinline preload="none" poster="assets/diversos/video-01.webp" aria-label="Vídeo 1 — Outros passeios"><source src="assets/diversos/video-01.mp4" type="video/mp4"></video>
-            <video controls playsinline preload="none" poster="assets/diversos/video-02.webp" aria-label="Vídeo 2 — Outros passeios"><source src="assets/diversos/video-02.mp4" type="video/mp4"></video>
+        <div class="video-group" aria-labelledby="videos-diversos">
+          <h3 id="videos-diversos">Outros passeios</h3>
+          <div class="video-pair">
+            <video controls playsinline preload="none" poster="assets/diversos/video-01.webp" aria-label="Outros passeios, vídeo 1">
+              <source src="assets/diversos/video-01.mp4" type="video/mp4">
+              <a href="assets/diversos/video-01.mp4">Abrir vídeo 1</a>
+            </video>
+            <video controls playsinline preload="none" poster="assets/diversos/video-02.webp" aria-label="Outros passeios, vídeo 2">
+              <source src="assets/diversos/video-02.mp4" type="video/mp4">
+              <a href="assets/diversos/video-02.mp4">Abrir vídeo 2</a>
+            </video>
+          </div>
+        </div>
         </div>
       </div>
     </section>
@@ -125,7 +208,8 @@
         <h2>Fale com o Bugão Show</h2>
         <p>Consulte datas, valores e o ponto de encontro com Roberto Tiba.</p>
         <div class="contact-links">
-          <a class="button" href="https://wa.me/5583999441272">Chamar no WhatsApp</a>
+          <a class="button" href="https://wa.me/5583999441272" target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Chamar no WhatsApp</a>
+          <a class="button button-outline" href="https://www.instagram.com/bugaoshow.turismo/" target="_blank" rel="noopener noreferrer"><svg class="button-icon" aria-hidden="true"><use href="#icon-instagram"></use></svg>Ver no Instagram</a>
           <a href="tel:+5583999441272">(83) 99944-1272</a>
           <a href="mailto:bugaoshow@gmail.com">bugaoshow@gmail.com</a>
         </div>
